@@ -1,0 +1,101 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+#lp-master-wrapper{--ruby:#de2456;--green:#16a34a;--cream:#f4e8e9;--muted:#bdb6bf;--edge:#39303a;box-sizing:border-box;position:relative;width:100%;max-width:100%;overflow:hidden;font-family:'Outfit',sans-serif!important;color:#f9f3f5!important;background:#09090d!important;line-height:1.5}
+#lp-master-wrapper *,#lp-master-wrapper *:before,#lp-master-wrapper *:after{box-sizing:border-box}
+#lp-master-wrapper h1,#lp-master-wrapper h2,#lp-master-wrapper h3,#lp-master-wrapper p{margin:0}
+#lp-master-wrapper h1,#lp-master-wrapper h2,#lp-master-wrapper h3{font-family:'Playfair Display',serif!important;color:#fff!important;line-height:1.12}
+#lp-master-wrapper p{color:#d9d2da!important;font-size:16px!important}
+#lp-master-wrapper img{max-width:100%;height:auto;display:block;border-radius:16px}
+#lp-master-wrapper .lp-top{background:#b41543!important;color:white!important;text-align:center;padding:11px 12px!important;font-size:13px!important;font-weight:700;letter-spacing:.06em}
+#lp-master-wrapper .lp-ticker{background:#21131c!important;color:#eadbe1!important;text-align:center;padding:11px 18px!important;font-size:12px!important;font-weight:600;letter-spacing:.08em}
+#lp-master-wrapper .lp-shell{width:min(1120px,calc(100% - 36px));margin:0 auto}
+#lp-master-wrapper .lp-section{padding:66px 0!important}
+#lp-master-wrapper .lp-hero{background:radial-gradient(ellipse at 75% 30%,#3a0b20 0%,#120b14 42%,#09090d 75%)!important;padding:60px 0 68px!important}
+#lp-master-wrapper .lp-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#lp-master-wrapper .lp-eyebrow{color:#ff7196!important;font-size:12px!important;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+#lp-master-wrapper .lp-hero h1{font-size:clamp(42px,4.9vw,68px)!important;margin:15px 0 18px}
+#lp-master-wrapper .lp-accent{color:#f04778!important}
+#lp-master-wrapper .lp-lead{font-size:19px!important;line-height:1.65;max-width:530px}
+#lp-master-wrapper .lp-photo{background:linear-gradient(135deg,#23111c,#09090d)!important;padding:8px!important;border:1px solid #653048;border-radius:22px;overflow:hidden;box-shadow:0 20px 70px #0008}
+#lp-master-wrapper .lp-photo img{width:100%;height:auto}
+#lp-master-wrapper .lp-mock-caption{color:#aa9ca4!important;text-align:center;font-size:11px!important;margin-top:9px}
+#lp-master-wrapper .lp-price-card{border:1px solid #633149;background:#180e16!important;padding:24px!important;border-radius:20px;margin:26px 0 16px}
+#lp-master-wrapper .lp-price-label{color:#ccc0c9!important;font-size:13px!important;font-weight:600}
+#lp-master-wrapper .lp-price{display:block;color:#fff!important;font-size:42px!important;font-weight:800;line-height:1.12;margin:5px 0}
+#lp-master-wrapper .lp-currency{font-size:14px!important;color:#c8b3bd!important}
+#lp-master-wrapper .cta{display:flex;justify-content:center;align-items:center;gap:8px;cursor:pointer;text-align:center;text-decoration:none!important;font-family:'Outfit',sans-serif!important;color:#fff!important;background:#16a34a!important;padding:19px 20px!important;border-radius:13px;font-weight:800;font-size:17px!important;box-shadow:0 9px 28px #0c682b55;min-height:58px;transition:transform .15s,filter .15s;user-select:none}
+#lp-master-wrapper .cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
+#lp-master-wrapper .lp-trust{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
+#lp-master-wrapper .lp-pill{border:1px solid #40343d;border-radius:99px;padding:9px 12px!important;color:#e6dce2!important;font-weight:600;font-size:12px!important;background:#1b151c!important}
+#lp-master-wrapper .lp-centered{text-align:center}
+#lp-master-wrapper .lp-title{font-size:clamp(33px,4vw,52px)!important;margin:12px auto 18px;max-width:810px}
+#lp-master-wrapper .lp-sub{max-width:680px;margin:0 auto 30px!important}
+#lp-master-wrapper .lp-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#lp-master-wrapper .lp-grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:center}
+#lp-master-wrapper .lp-feature{background:#18131b!important;border:1px solid #392e38;border-radius:20px;padding:28px!important}
+#lp-master-wrapper .lp-feature .lp-symbol{font-size:30px!important;margin-bottom:13px}
+#lp-master-wrapper .lp-feature h3{font-family:'Outfit',sans-serif!important;font-size:21px!important;margin-bottom:12px}
+#lp-master-wrapper .lp-feature p{font-size:15px!important}
+#lp-master-wrapper .lp-soft{background:linear-gradient(180deg,#100d13,#1b1019 50%,#100d13)!important}
+#lp-master-wrapper .lp-copy h2{font-size:clamp(31px,3.5vw,49px)!important;margin:12px 0 19px}
+#lp-master-wrapper .lp-copy p{margin-bottom:20px}
+#lp-master-wrapper .lp-check{display:grid;gap:12px;margin:24px 0}
+#lp-master-wrapper .lp-check div{color:#f3e8ed!important;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+#lp-master-wrapper .lp-check b{color:#f04778!important}
+#lp-master-wrapper .lp-steps{counter-reset:lp-step;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+#lp-master-wrapper .lp-step{border:1px solid #45323e;border-radius:17px;padding:27px!important;background:#19121a!important;text-align:center}
+#lp-master-wrapper .lp-number{display:inline-grid;place-items:center;background:#9e1740!important;color:white!important;border-radius:99px;width:47px;height:47px;font-size:22px!important;font-weight:800;margin-bottom:16px}
+#lp-master-wrapper .lp-step h3{font-family:'Outfit',sans-serif!important;font-size:18px!important;margin-bottom:10px}
+#lp-master-wrapper .lp-step p{font-size:14px!important}
+#lp-master-wrapper .lp-offer{border:1px solid #a52d50;border-radius:22px;background:linear-gradient(135deg,#27101c,#141017)!important;padding:30px!important;max-width:620px;margin:28px auto 0;box-shadow:0 0 80px #a8003824}
+#lp-master-wrapper .lp-offer-head{font-size:14px!important;color:#ffc9d8!important;font-weight:700;letter-spacing:.08em}
+#lp-master-wrapper .lp-offer .lp-price{font-size:48px!important}
+#lp-master-wrapper .lp-note{color:#a99ca6!important;font-size:12px!important;line-height:1.5}
+#lp-master-wrapper .lp-questions{max-width:820px;margin:27px auto 0}
+#lp-master-wrapper details{border-bottom:1px solid #42333e;padding:20px 0!important}
+#lp-master-wrapper summary{list-style:none;cursor:pointer;color:#fff!important;font-size:17px!important;font-weight:700;display:flex;justify-content:space-between;gap:15px}
+#lp-master-wrapper summary:after{content:'+';color:#ea3b6c;font-size:24px}
+#lp-master-wrapper details[open] summary:after{content:'−'}
+#lp-master-wrapper details p{margin-top:13px!important;font-size:15px!important}
+#lp-master-wrapper .lp-final{padding:70px 0 105px!important;background:radial-gradient(ellipse at center,#421026 0%,#190c16 55%,#09090d 100%)!important;text-align:center}
+#lp-master-wrapper .lp-final .cta{max-width:470px;margin:24px auto 0}
+#lp-master-wrapper .lp-sticky{position:sticky;bottom:0;z-index:99;background:#0e0b10f2!important;border-top:1px solid #6b2c46;backdrop-filter:blur(12px);padding:11px max(18px,calc((100% - 1120px)/2))!important;display:flex;justify-content:space-between;align-items:center;gap:16px}
+#lp-master-wrapper .lp-sticky-label{color:#d7c9d0!important;font-size:12px!important}
+#lp-master-wrapper .lp-sticky strong{color:#fff!important;font-size:23px!important;white-space:nowrap}
+#lp-master-wrapper .lp-sticky .cta{font-size:14px!important;min-height:47px;padding:12px 18px!important;max-width:330px;flex:1}
+@media(max-width:800px){#lp-master-wrapper .lp-shell{width:min(560px,calc(100% - 32px))}#lp-master-wrapper .lp-hero-grid,#lp-master-wrapper .lp-grid2,#lp-master-wrapper .lp-grid3,#lp-master-wrapper .lp-steps{grid-template-columns:1fr}#lp-master-wrapper .lp-hero-grid{gap:24px}#lp-master-wrapper .lp-hero{padding:34px 0 45px!important}#lp-master-wrapper .lp-hero-image{order:-1}#lp-master-wrapper .lp-section{padding:46px 0!important}#lp-master-wrapper .lp-hero h1{font-size:42px!important}#lp-master-wrapper .lp-title{font-size:35px!important}#lp-master-wrapper .lp-lead{font-size:16px!important}#lp-master-wrapper .lp-price{font-size:37px!important}#lp-master-wrapper .lp-photo{max-width:440px;margin:0 auto}#lp-master-wrapper .lp-feature,#lp-master-wrapper .lp-step{padding:23px!important}#lp-master-wrapper .lp-sticky{padding:10px 14px!important}#lp-master-wrapper .lp-sticky strong{font-size:20px!important}#lp-master-wrapper .lp-sticky .cta{font-size:13px!important;padding:11px!important;min-height:46px}#lp-master-wrapper .lp-final{padding-bottom:90px!important}}
+@media(prefers-reduced-motion:reduce){#lp-master-wrapper .cta{transition:none}}
+</style>
+<div id="lp-master-wrapper" lang="es-CO">
+  <div class="lp-top">🇨🇴 ELIXIR DE ATRACCIÓN · PIDE EN LÍNEA</div>
+  <div class="lp-ticker">✦ FORMATO ROLL-ON 10 ML &nbsp; · &nbsp; ✦ SIN AROMA* &nbsp; · &nbsp; ✦ DISCRETO Y PRÁCTICO</div>
+  <section class="lp-hero"><div class="lp-shell lp-hero-grid">
+    <div class="lp-hero-copy"><div class="lp-eyebrow">SEN ÍNTIMO · RITUAL MASCULINO</div><h1>La atracción comienza con <span class="lp-accent">tu presencia.</span></h1>
+      <p class="lp-lead">Los detalles también hablan de ti. Descubre un roll-on masculino de 10 ml diseñado para complementar tu rutina de cuidado personal de una forma discreta y práctica.</p>
+      <div class="lp-price-card"><div class="lp-price-label">PRECIO POR 1 UNIDAD</div><strong class="lp-price">$110.000 <small class="lp-currency">COP</small></strong><p class="lp-note">El costo de envío y las condiciones de pago se confirman antes de finalizar el pedido.</p></div>
+      <a class="cta es-popup-button-overwrite" role="button" tabindex="0">🛒 PEDIR MI ELIXIR AHORA</a>
+      <div class="lp-trust"><span class="lp-pill">✓ Presentación de 10 ml</span><span class="lp-pill">✓ Fácil aplicación</span><span class="lp-pill">✓ Pedido mediante EasySell</span></div>
+    </div>
+    <div class="lp-hero-image"><div class="lp-photo"><img src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/elixir-de-atraccion/main/images/hero.svg" width="1000" height="1200" alt="Mockup ilustrativo de caja y roll-on masculino Elixir de Atracción Sen Íntimo 10 ml" fetchpriority="high" style="max-width:100%;height:auto;display:block;"></div><p class="lp-mock-caption">Diseño conceptual del empaque; puede diferir de la presentación entregada.</p></div>
+  </div></section>
+  <section class="lp-section"><div class="lp-shell lp-centered"><div class="lp-eyebrow">MENOS COMPLICACIONES · MÁS ESTILO</div><h2 class="lp-title">Un pequeño detalle para tus grandes momentos.</h2><p class="lp-sub">Un complemento de cuidado personal pensado para acompañarte en tu día a día y en ocasiones especiales.</p>
+    <div class="lp-grid3"><div class="lp-feature"><div class="lp-symbol">◆</div><h3>Discreto</h3><p>Su presentación compacta cabe fácilmente en tu rutina y en tu bolso de viaje.</p></div><div class="lp-feature"><div class="lp-symbol">✦</div><h3>Aplicación directa</h3><p>El formato roll-on permite aplicar el producto sin atomizadores.</p></div><div class="lp-feature"><div class="lp-symbol">◈</div><h3>Tu estilo personal</h3><p>Incorpóralo a tus hábitos de cuidado sin cambiar tu forma de vestir o presentarte.</p></div></div>
+  </div></section>
+  <section class="lp-section lp-soft"><div class="lp-shell lp-grid2"><div class="lp-photo"><img loading="lazy" src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/elixir-de-atraccion/main/images/detalle.svg" width="1200" height="850" alt="Ilustración de detalle del roll-on masculino Sen Íntimo" style="max-width:100%;height:auto;display:block;"></div><div class="lp-copy"><div class="lp-eyebrow">EL DETALLE INVISIBLE</div><h2>Lo esencial no siempre se ve.</h2><p>Una presentación sobria y portátil para complementar tu rutina personal. Con un diseño negro y rubí que refleja una estética masculina contemporánea.</p><div class="lp-check"><div><b>✓</b> Frasco roll-on de 10 ml.</div><div><b>✓</b> Aplicación localizada.</div><div><b>✓</b> Envase compacto y discreto.</div><div><b>✓</b> Puede acompañar tu fragancia habitual si el fabricante confirma su compatibilidad.</div></div><a class="cta es-popup-button-overwrite" role="button" tabindex="0">QUIERO CONOCER MI OFERTA</a></div></div></section>
+  <section class="lp-section"><div class="lp-shell lp-grid2"><div class="lp-copy"><div class="lp-eyebrow">SENCILLO EN CADA MOMENTO</div><h2>Una rutina de segundos.</h2><p>Según las indicaciones suministradas para este producto, aplica el roll-on de manera localizada sobre piel sana en zonas como las muñecas o el cuello.</p><div class="lp-check"><div><b>01</b> Usa una pequeña cantidad.</div><div><b>02</b> Evita ojos, mucosas y piel irritada.</div><div><b>03</b> Suspende el uso si aparece irritación.</div></div><p class="lp-note">Solo uso externo. Sigue siempre las instrucciones y precauciones del empaque oficial.</p></div><div class="lp-photo"><img loading="lazy" src="https://raw.githubusercontent.com/ekop12ijbdhfqwjknedlq/elixir-de-atraccion/main/images/aplicacion.svg" width="1200" height="850" alt="Ilustración de la aplicación de un roll-on masculino sobre la muñeca" style="max-width:100%;height:auto;display:block;"></div></div></section>
+  <section class="lp-section lp-soft"><div class="lp-shell lp-centered"><div class="lp-eyebrow">ORDENA EN TRES PASOS</div><h2 class="lp-title">Comprar es sencillo.</h2><p class="lp-sub">Completa tus datos en el formulario de pedido de la tienda. Los métodos de pago y la cobertura se mostrarán o confirmarán durante el proceso.</p><div class="lp-steps"><div class="lp-step"><span class="lp-number">1</span><h3>Haces tu pedido</h3><p>Selecciona la oferta en el formulario EasySell.</p></div><div class="lp-step"><span class="lp-number">2</span><h3>Confirmamos los datos</h3><p>El equipo de la tienda verifica disponibilidad y condiciones de entrega.</p></div><div class="lp-step"><span class="lp-number">3</span><h3>Recibes tu producto</h3><p>El pago se realiza según el método confirmado para tu zona.</p></div></div></div></section>
+  <section class="lp-section"><div class="lp-shell lp-centered"><div class="lp-eyebrow">PRESENTACIÓN INDIVIDUAL</div><h2 class="lp-title">Elige tu próximo detalle.</h2><div class="lp-offer"><div class="lp-offer-head">ELIXIR DE ATRACCIÓN · SEN ÍNTIMO</div><h3 style="font-family:'Outfit',sans-serif!important;font-size:26px!important;margin:14px 0">1 ROLL-ON · 10 ML</h3><div class="lp-price">$110.000 <small class="lp-currency">COP</small></div><p style="margin:0 0 24px!important">Un producto compacto para acompañar tu rutina de cuidado masculino.</p><a class="cta es-popup-button-overwrite" role="button" tabindex="0">🛒 PEDIR AHORA</a><p class="lp-note" style="margin-top:15px!important">Los kits, descuentos, costos de envío y métodos de pago están sujetos a la configuración real del formulario de la tienda.</p></div></div></section>
+  <section class="lp-section lp-soft"><div class="lp-shell"><div class="lp-centered"><div class="lp-eyebrow">RESUELVE TUS DUDAS</div><h2 class="lp-title">Preguntas frecuentes</h2></div><div class="lp-questions"><details><summary>¿Qué incluye mi pedido?</summary><p>Una unidad de Sen Íntimo Elixir de Atracción en formato roll-on de 10 ml. La presentación comercial definitiva debe coincidir con la que confirme la tienda antes del despacho.</p></details><details><summary>¿Es un perfume tradicional?</summary><p>El proveedor lo presenta como una loción roll-on masculina. La ficha recibida describe una fórmula sin olor; revisa la etiqueta final para conocer su composición y sus características exactas.</p></details><details><summary>¿Cómo se aplica?</summary><p>Desliza el aplicador en una pequeña zona de piel sana, según el modo de uso del fabricante. Evita el contacto con ojos, mucosas y piel irritada.</p></details><details><summary>¿Garantiza atraer a otras personas?</summary><p>No. La atracción interpersonal depende de muchos factores y no se pueden garantizar efectos sobre los sentimientos o el deseo de otras personas.</p></details><details><summary>¿Puedo pagar cuando llegue?</summary><p>Las condiciones de pago contra entrega dependen de la cobertura y de los métodos habilitados por la tienda. Confirma la opción disponible al completar el formulario.</p></details><details><summary>¿El envío es gratis?</summary><p>El costo de envío depende de la oferta y la ubicación. Consulta el valor final antes de confirmar tu pedido.</p></details></div></div></section>
+  <section class="lp-final"><div class="lp-shell"><div class="lp-eyebrow">SEN ÍNTIMO · ELIXIR DE ATRACCIÓN</div><h2 class="lp-title">El estilo está en los detalles. <span class="lp-accent">Elige el tuyo.</span></h2><p>Presentación roll-on de 10 ml · $110.000 COP</p><a class="cta es-popup-button-overwrite" role="button" tabindex="0">🛒 PEDIR MI ELIXIR</a><p class="lp-note" style="margin-top:16px!important">La imagen muestra un empaque conceptual. Verifica la presentación final del producto antes de publicar.</p></div></section>
+  <div class="lp-sticky"><div><div class="lp-sticky-label">SEN ÍNTIMO · 10 ML</div><strong>$110.000 COP</strong></div><a class="cta es-popup-button-overwrite" role="button" tabindex="0">PEDIR AHORA</a></div>
+</div>
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.es-popup-button-overwrite') : null;
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+  });
+})();
+</script>
